@@ -1,6 +1,6 @@
 ### Hi, I'm Matteo
 
-I'm a developer from Italy, actively contributing to Linux and open source projects. I work mostly with C#/.NET, TypeScript and Python.
+I'm a developer from Italy, actively contributing to Linux and open source projects. I work mostly with C#/.NET, TypeScript and Python. More on [matteomaggiolini.com](https://matteomaggiolini.com).
 
 **Projects**
 - [zytto](https://github.com/webinadvance/zytto): masks your private data locally before AI coding tools send it out
