@@ -14,3 +14,4 @@ Senior .NET full stack engineer from Italy with over 20 years of experience, str
 - systemd: [`busctl --auto-start` fix](https://github.com/systemd/systemd/pull/45528)
 - MLT: [use-after-free security fix](https://github.com/mltframework/mlt/pull/1418), [crash fix](https://github.com/mltframework/mlt/pull/1416), [DTD fix](https://github.com/mltframework/mlt/pull/1417)
 - Ruff: [`SIM401` false positive fix](https://github.com/astral-sh/ruff/pull/32125)
+- frei0r: [NTSC effect transparency fix](https://github.com/dyne/frei0r/pull/357)
