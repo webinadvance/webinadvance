@@ -1,8 +1,12 @@
 ### Hi, I'm Matteo
 
-I'm a developer from Italy, actively contributing to Linux and open source projects. I work mostly with C#/.NET, TypeScript and Python. More on [matteomaggiolini.com](https://matteomaggiolini.com).
+Senior .NET full stack engineer from Italy with over 20 years of experience, strongest in .NET, React and Azure. I'm actively contributing to Linux and open source projects. Open to remote freelance work across Europe. More on [matteomaggiolini.com](https://matteomaggiolini.com) and [LinkedIn](https://www.linkedin.com/in/matteo-maggiolini-810a4551/).
 
-**Projects**
+**Products**
+- [Prenotacorsi](https://prenotacorsi.com): booking platform used by gym chains in Italy
+- [Ndovai](https://ndovai.com): AI-powered event aggregator
+
+**Open source projects**
 - [zytto](https://github.com/webinadvance/zytto): masks your private data locally before AI coding tools send it out
 - [waybar-ai-meters](https://github.com/webinadvance/waybar-ai-meters): AI plan usage in your Waybar
 
