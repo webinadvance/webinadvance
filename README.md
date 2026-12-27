@@ -12,6 +12,7 @@ Senior .NET full stack engineer from Italy with over 20 years of experience, str
 
 **Merged open source work**
 - Avalonia: [Downloads folder fix on Linux and macOS](https://github.com/AvaloniaUI/Avalonia/pull/23339)
+- MudBlazor: [DataGrid wrong totals fix](https://github.com/MudBlazor/MudBlazor/pull/14685)
 - systemd: [`busctl --auto-start` fix](https://github.com/systemd/systemd/pull/45528)
 - MLT: [use-after-free security fix](https://github.com/mltframework/mlt/pull/1418), [crash fix](https://github.com/mltframework/mlt/pull/1416), [DTD fix](https://github.com/mltframework/mlt/pull/1417)
 - Ruff: [`SIM401` false positive fix](https://github.com/astral-sh/ruff/pull/32125)
