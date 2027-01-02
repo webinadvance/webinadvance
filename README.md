@@ -9,7 +9,6 @@ Senior .NET full stack engineer from Italy with over 20 years of experience, str
 **Open source projects**
 - [lumamix](https://github.com/webinadvance/lumamix): desktop DJ mixing app in C++20/JUCE with AI mix planning, YouTube decks, and USB-MIDI controllers
 - [zytto](https://github.com/webinadvance/zytto): masks your private data locally before AI coding tools send it out
-- [waybar-ai-meters](https://github.com/webinadvance/waybar-ai-meters): AI plan usage in your Waybar
 
 **Merged open source work**
 - Avalonia: [Downloads folder fix on Linux and macOS](https://github.com/AvaloniaUI/Avalonia/pull/23339)
